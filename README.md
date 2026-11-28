@@ -67,8 +67,8 @@ bash HG-Tools.sh
 ### 方式二：Git 克隆
 
 ```bash
-git clone https://github.com/aa666root-sketch/-.git
-cd ./-          # 仓库名为 "-"，进入目录
+git clone https://github.com/aa666root-sketch/HG-Tools.git
+cd HG-Tools
 bash HG-Tools.sh
 ```
 
